@@ -3,443 +3,109 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fad Rian | Enterprise Data & Digital Governance Consultant</title>
-<style>
-/* Modern Glassmorphism Design System */
-:root {
-    --bg: #090d16;
-    --panel: rgba(255, 255, 255, 0.03);
-    --panel-hover: rgba(255, 255, 255, 0.07);
-    --border: rgba(255, 255, 255, 0.08);
-    --border-hover: rgba(56, 189, 248, 0.3);
-    --text: #f8fafc;
-    --muted: #64748b;
-    --accent: #0ea5e9;
-    --accent-light: #38bdf8;
-    --accent2: #10b981;
+<title>Rian Padri | Enterprise Data & Digital Governance Consultant</title>
+<<style>
+:root{
+--bg:#050816;
+--panel:rgba(255,255,255,.06);
+--border:rgba(255,255,255,.12);
+--text:#f1f5f9;
+--muted:#94a3b8;
+--accent:#38bdf8;
+--accent2:#22c55e;
 }
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{
+font-family:Inter,Segoe UI,sans-serif;
+background:
+radial-gradient(circle at top left,#0ea5e930,transparent 30%),
+radial-gradient(circle at top right,#22c55e20,transparent 25%),
+var(--bg);
+color:var(--text);
 }
-
-body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
-    background: 
-        radial-gradient(circle at 10% 15%, rgba(14, 165, 233, 0.12) 0%, transparent 40%),
-        radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.08) 0%, transparent 35%),
-        var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
+.container{max-width:1280px;margin:auto;padding:0 24px}
+header{
+position:fixed;width:100%;top:0;z-index:999;
+backdrop-filter:blur(18px);
+background:rgba(5,8,22,.7);
+border-bottom:1px solid var(--border);
 }
-
-.container {
-    max-width: 1200px;
-    margin: auto;
-    padding: 0 24px;
+header .container{
+display:flex;justify-content:space-between;align-items:center;
+padding:20px 24px;
 }
-
-/* Premium Header Navigation */
-header {
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 999;
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    background: rgba(9, 13, 22, 0.75);
-    border-bottom: 1px solid var(--border);
-    transition: all 0.3s ease;
+.logo{font-size:30px;font-weight:800}
+.logo span{color:var(--accent)}
+nav a{color:white;text-decoration:none;margin-left:24px}
+.hero{min-height:100vh;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.badge{
+display:inline-block;padding:10px 18px;border-radius:50px;
+background:var(--panel);border:1px solid var(--border);color:var(--accent)
 }
-
-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 18px 24px;
+h1{font-size:72px;line-height:1.05;margin:20px 0}
+.gradient{
+background:linear-gradient(90deg,#38bdf8,#22c55e);
+-webkit-background-clip:text;color:transparent
 }
-
-.logo {
-    font-size: 1.4rem;
-    font-weight: 800;
-    letter-spacing: -0.03em;
+.hero p{font-size:20px;color:var(--muted)}
+.btn{
+display:inline-block;margin-top:30px;padding:14px 22px;
+border-radius:12px;text-decoration:none;color:white;
+background:linear-gradient(90deg,#0ea5e9,#0284c7)
 }
-
-.logo span {
-    color: var(--accent-light);
+.glass{
+background:var(--panel);
+backdrop-filter:blur(20px);
+border:1px solid var(--border);
+border-radius:24px;
 }
-
-nav a {
-    color: #cbd5e1;
-    text-decoration: none;
-    margin-left: 28px;
-    font-size: 0.9rem;
-    font-weight: 500;
-    transition: color 0.2s ease;
+.profile{
+padding:30px;text-align:center
 }
-
-nav a:hover {
-    color: var(--accent-light);
+.avatar{
+width:220px;height:220px;border-radius:50%;
+margin:auto;
+background:linear-gradient(135deg,#38bdf8,#22c55e);
+display:flex;align-items:center;justify-content:center;
+font-size:72px;font-weight:bold;
 }
-
-/* Hero Section Style */
-.hero {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding-top: 80px;
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.stat{padding:20px;text-align:center}
+.stat h3{color:var(--accent);font-size:34px}
+section{padding:100px 0}
+.title{text-align:center;font-size:42px;margin-bottom:15px}
+.sub{text-align:center;color:var(--muted);max-width:850px;margin:auto;margin-bottom:50px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{padding:24px}
+.case-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:24px}
+.case{overflow:hidden}
+.mock{
+height:220px;padding:18px;
+background:linear-gradient(135deg,#0f172a,#1e293b)
 }
-
-.hero-grid {
-    display: grid;
-    grid-template-columns: 1.25fr 0.75fr;
-    gap: 60px;
-    align-items: center;
+.kpi-row{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.kpi{background:#08111f;padding:10px;border-radius:10px;text-align:center;font-size:12px}
+.chart{height:120px;margin-top:12px;border-radius:12px;position:relative;overflow:hidden}
+.chart:before{
+content:'';position:absolute;left:-10%;top:50%;
+width:120%;height:3px;background:linear-gradient(90deg,#38bdf8,#22c55e);
+transform:rotate(-8deg);
+animation:move 3s infinite alternate;
 }
-
-.badge {
-    display: inline-block;
-    padding: 6px 14px;
-    border-radius: 20px;
-    background: rgba(14, 165, 233, 0.1);
-    border: 1px solid rgba(14, 165, 233, 0.2);
-    color: var(--accent-light);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-}
-
-h1 {
-    font-size: 3.5rem;
-    font-weight: 800;
-    letter-spacing: -0.04em;
-    line-height: 1.15;
-    margin: 20px 0;
-}
-
-.gradient {
-    background: linear-gradient(90deg, #38bdf8, #10b981);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
-}
-
-.hero p {
-    font-size: 1.1rem;
-    color: #94a3b8;
-    font-weight: 400;
-    max-width: 620px;
-}
-
-/* Call to Action Button */
-.btn {
-    display: inline-block;
-    margin-top: 32px;
-    padding: 12px 28px;
-    border-radius: 8px;
-    text-decoration: none;
-    color: white;
-    font-size: 0.95rem;
-    font-weight: 600;
-    background: linear-gradient(90deg, var(--accent), #0284c7);
-    box-shadow: 0 4px 14px rgba(14, 165, 233, 0.3);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4);
-}
-
-/* Glassmorphism Structural Cards */
-.glass {
-    background: var(--panel);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.profile {
-    padding: 40px;
-    text-align: center;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-}
-
-.profile:hover {
-    border-color: var(--border-hover);
-    box-shadow: 0 12px 30px rgba(14, 165, 233, 0.1);
-}
-
-.avatar {
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
-    margin: auto;
-    background: linear-gradient(135deg, #0ea5e9, #10b981);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 2.8rem;
-    font-weight: 800;
-    color: white;
-    box-shadow: 0 8px 24px rgba(14, 165, 233, 0.2);
-}
-
-/* Metrics Dashboard Grid */
-.stats {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 16px;
-    margin-top: 40px;
-}
-
-.stat {
-    padding: 20px;
-    text-align: left;
-}
-
-.stat h3 {
-    color: #ffffff;
-    font-size: 1.8rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    margin-bottom: 2px;
-}
-
-.stat p {
-    font-size: 0.8rem;
-    color: #64748b;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-}
-
-section {
-    padding: 100px 0;
-}
-
-.title {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    margin-bottom: 12px;
-}
-
-.sub {
-    color: #94a3b8;
-    max-width: 720px;
-    margin-bottom: 48px;
-    font-size: 1.05rem;
-}
-
-/* Timeline Experience Components */
-.timeline {
-    max-width: 1000px;
-}
-
-.item {
-    padding: 28px;
-    margin-bottom: 20px;
-    border-left: 4px solid var(--accent-light);
-}
-
-.item h3 {
-    font-size: 1.25rem;
-    font-weight: 600;
-    margin-bottom: 6px;
-}
-
-.item p {
-    color: #cbd5e1;
-    font-size: 0.95rem;
-}
-
-/* Case Study Section Styles */
-.case-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-    gap: 24px;
-}
-
-.case {
-    overflow: hidden;
-}
-
-.case:hover {
-    transform: translateY(-4px);
-    border-color: var(--border-hover);
-    background: var(--panel-hover);
-    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
-}
-
-/* Simulated Framework Image Covers */
-.mock {
-    height: 180px;
-    padding: 20px;
-    background: #060913;
-    border-bottom: 1px solid var(--border);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.kpi-row {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
-}
-
-.kpi {
-    background: #0f172a;
-    border: 1px solid rgba(255,255,255,0.05);
-    padding: 8px 4px;
-    border-radius: 6px;
-    text-align: center;
-    font-size: 0.7rem;
-    font-weight: 600;
-    color: #e2e8f0;
-}
-
-/* Elegant CSS Simulated Waveform Lines */
-.chart {
-    height: 70px;
-    margin-top: 10px;
-    border-radius: 8px;
-    position: relative;
-    overflow: hidden;
-    background: repeating-linear-gradient(0deg, transparent, transparent 10px, rgba(255,255,255,0.02) 10px, rgba(255,255,255,0.02) 11px);
-}
-
-.chart:before {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 20px;
-    height: 14px;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C150,100 350,20 500,60 C650,100 850,20 1000,60 C1150,100 1300,60 1400,60 L1400,120 L0,120 Z' fill='rgba(14,165,233,0.15)'%3E%3C/path%3E%3Cpath d='M0,60 C150,100 350,20 500,60 C650,100 850,20 1000,60 C1150,100 1300,60 1400,60' stroke='%2338bdf8' stroke-width='2' fill='none'%3E%3C/path%3E%3C/svg%3E") repeat-x;
-    background-size: 600px 100%;
-    animation: wave 4s linear infinite;
-}
-
-@keyframes wave {
-    0% { background-position-x: 0px; }
-    100% { background-position-x: -600px; }
-}
-
-.content {
-    padding: 28px;
-}
-
-.tag {
-    color: var(--accent-light);
-    font-size: 0.7rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    margin-bottom: 8px;
-    text-transform: uppercase;
-}
-
-.content h3 {
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 8px;
-}
-
-.content p {
-    color: #94a3b8;
-    font-size: 0.88rem;
-}
-
-/* Technology Stack Module */
-.grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
-}
-
-.card {
-    padding: 28px;
-}
-
-.card:hover {
-    border-color: rgba(255,255,255,0.15);
-    background: var(--panel-hover);
-}
-
-.card h3 {
-    font-size: 1.1rem;
-    font-weight: 600;
-    margin-bottom: 16px;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 8px;
-}
-
-.card ul {
-    list-style: none;
-}
-
-.card ul li {
-    font-size: 0.9rem;
-    color: #cbd5e1;
-    margin-bottom: 8px;
-    display: flex;
-    align-items: center;
-}
-
-.card ul li:before {
-    content: "•";
-    color: var(--accent-light);
-    font-weight: bold;
-    display: inline-block;
-    width: 15px;
-}
-
-/* Bottom Call-To-Action Framework */
-.cta {
-    text-align: center;
-    padding: 60px 40px;
-    background: linear-gradient(180deg, var(--panel) 0%, rgba(14, 165, 233, 0.03) 100%);
-}
-
-footer {
-    text-align: center;
-    padding: 40px;
-    color: #475569;
-    font-size: 0.85rem;
-    border-top: 1px solid var(--border);
-}
-
-/* Flawless Mobile Responsiveness Layout */
-@media (max-width: 960px) {
-    .hero-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-        text-align: center;
-    }
-    .hero {
-        padding-top: 120px;
-        padding-bottom: 60px;
-    }
-    .hero p {
-        margin: 0 auto;
-    }
-    h1 {
-        font-size: 2.6rem;
-    }
-    .stats {
-        grid-template-columns: repeat(2, 1fr);
-        max-width: 500px;
-        margin: 30px auto 0 auto;
-    }
-    nav {
-        display: none; /* Can be enhanced to a burger-menu if needed */
-    }
+@keyframes move{from{top:70%}to{top:20%}}
+.content{padding:24px}
+.tag{color:var(--accent);font-size:12px;font-weight:700}
+.timeline{max-width:900px;margin:auto}
+.item{padding:24px;margin-bottom:20px;border-left:4px solid var(--accent)}
+.tech{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.tech ul{margin-top:10px;padding-left:20px;color:var(--muted)}
+.cta{text-align:center;padding:60px}
+footer{text-align:center;padding:40px;color:var(--muted)}
+@media(max-width:900px){
+.hero-grid{grid-template-columns:1fr}
+h1{font-size:48px}
+.stats{grid-template-columns:repeat(2,1fr)}
 }
 </style>
 </head>
@@ -447,7 +113,7 @@ footer {
 
 <header>
 <div class="container">
-<div class="logo">FadRian<span>.</span></div>
+<div class="logo">RianPadri<span>.</span></div>
 <nav>
 <a href="#about">About</a>
 <a href="#experience">Experience</a>
@@ -475,8 +141,10 @@ footer {
 </div>
 
 <div class="glass profile">
-<div class="avatar">FR</div>
-<h2 style="margin-top:24px">Fad Rian</h2>
+<div class="avatar">
+    <img src="Pas Foto.png" alt="Fad Rian" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+</div>
+<h2 style="margin-top:24px">Rian Padri</h2>
 <p style="color:#64748b; font-size: 0.9rem; margin-top: 4px; letter-spacing: 0.02em;">Data Management Specialist</p>
 </div>
 </div>
@@ -682,13 +350,13 @@ footer {
 <h2 class="title">Technology Stack</h2>
 <p class="sub" style="margin-bottom: 40px;">Core technologies and methodologies utilized across enterprise-level implementations.</p>
 <div class="grid">
-<div class="glass card"><h3>Data & Database</h3><ul><li>PostgreSQL</li><li>SQL Architecture</li><li>Data Modeling</li></ul></div>
+<div class="glass card"><h3>Data & Database</h3><ul><li>PostgreSQL</li><li>SQL Architecture</li><li>Data Modeling</li><li>Data Entry</li></ul></div>
 <div class="glass card"><h3>Analytics & Reporting</h3><ul><li>Grafana Enterprise</li><li>Advanced Excel</li><li>KPI Reporting</li></ul></div>
 <div class="glass card"><h3>Governance</h3><ul><li>Records Management</li><li>Audit Support</li><li>Security Monitoring</li></ul></div>
 </div>
 </div>
 </section>
-
+<!-- 
 <section>
 <div class="container">
 <div class="glass cta">
@@ -697,9 +365,9 @@ footer {
 <a href="mailto:your-email@example.com" class="btn">Schedule Consultation</a>
 </div>
 </div>
-</section>
+</section> -->
 
-<footer>© 2026 Fad Rian | Enterprise Data & Digital Governance Consultant</footer>
+<footer>© 2026 Rian Padri | Enterprise Data & Digital Governance Consultant</footer>
 
 </body>
 </html>
