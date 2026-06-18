@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fad Rian | Enterprise Data & Digital Governance Consultant</title>
+<style>
+/* Modern Glassmorphism Design System */
+:root {
+    --bg: #090d16;
+    --panel: rgba(255, 255, 255, 0.03);
+    --panel-hover: rgba(255, 255, 255, 0.07);
+    --border: rgba(255, 255, 255, 0.08);
+    --border-hover: rgba(56, 189, 248, 0.3);
+    --text: #f8fafc;
+    --muted: #64748b;
+    --accent: #0ea5e9;
+    --accent-light: #38bdf8;
+    --accent2: #10b981;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: 
+        radial-gradient(circle at 10% 15%, rgba(14, 165, 233, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(16, 185, 129, 0.08) 0%, transparent 35%),
+        var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 24px;
+}
+
+/* Premium Header Navigation */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 999;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: rgba(9, 13, 22, 0.75);
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 24px;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+.logo span {
+    color: var(--accent-light);
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 28px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--accent-light);
+}
+
+/* Hero Section Style */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(14, 165, 233, 0.1);
+    border: 1px solid rgba(14, 165, 233, 0.2);
+    color: var(--accent-light);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+h1 {
+    font-size: 3.5rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.gradient {
+    background: linear-gradient(90deg, #38bdf8, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #94a3b8;
+    font-weight: 400;
+    max-width: 620px;
+}
+
+/* Call to Action Button */
+.btn {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 12px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 600;
+    background: linear-gradient(90deg, var(--accent), #0284c7);
+    box-shadow: 0 4px 14px rgba(14, 165, 233, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4);
+}
+
+/* Glassmorphism Structural Cards */
+.glass {
+    background: var(--panel);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.profile {
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.profile:hover {
+    border-color: var(--border-hover);
+    box-shadow: 0 12px 30px rgba(14, 165, 233, 0.1);
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin: auto;
+    background: linear-gradient(135deg, #0ea5e9, #10b981);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: white;
+    box-shadow: 0 8px 24px rgba(14, 165, 233, 0.2);
+}
+
+/* Metrics Dashboard Grid */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.stat {
+    padding: 20px;
+    text-align: left;
+}
+
+.stat h3 {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 2px;
+}
+
+.stat p {
+    font-size: 0.8rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+section {
+    padding: 100px 0;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+}
+
+.sub {
+    color: #94a3b8;
+    max-width: 720px;
+    margin-bottom: 48px;
+    font-size: 1.05rem;
+}
+
+/* Timeline Experience Components */
+.timeline {
+    max-width: 1000px;
+}
+
+.item {
+    padding: 28px;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--accent-light);
+}
+
+.item h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.item p {
+    color: #cbd5e1;
+    font-size: 0.95rem;
+}
+
+/* Case Study Section Styles */
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+}
+
+.case {
+    overflow: hidden;
+}
+
+.case:hover {
+    transform: translateY(-4px);
+    border-color: var(--border-hover);
+    background: var(--panel-hover);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+/* Simulated Framework Image Covers */
+.mock {
+    height: 180px;
+    padding: 20px;
+    background: #060913;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+.kpi {
+    background: #0f172a;
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 8px 4px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+/* Elegant CSS Simulated Waveform Lines */
+.chart {
+    height: 70px;
+    margin-top: 10px;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+    background: repeating-linear-gradient(0deg, transparent, transparent 10px, rgba(255,255,255,0.02) 10px, rgba(255,255,255,0.02) 11px);
+}
+
+.chart:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 20px;
+    height: 14px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0,60 C150,100 350,20 500,60 C650,100 850,20 1000,60 C1150,100 1300,60 1400,60 L1400,120 L0,120 Z' fill='rgba(14,165,233,0.15)'%3E%3C/path%3E%3Cpath d='M0,60 C150,100 350,20 500,60 C650,100 850,20 1000,60 C1150,100 1300,60 1400,60' stroke='%2338bdf8' stroke-width='2' fill='none'%3E%3C/path%3E%3C/svg%3E") repeat-x;
+    background-size: 600px 100%;
+    animation: wave 4s linear infinite;
+}
+
+@keyframes wave {
+    0% { background-position-x: 0px; }
+    100% { background-position-x: -600px; }
+}
+
+.content {
+    padding: 28px;
+}
+
+.tag {
+    color: var(--accent-light);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+}
+
+.content h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.content p {
+    color: #94a3b8;
+    font-size: 0.88rem;
+}
+
+/* Technology Stack Module */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    padding: 28px;
+}
+
+.card:hover {
+    border-color: rgba(255,255,255,0.15);
+    background: var(--panel-hover);
+}
+
+.card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 8px;
+}
+
+.card ul {
+    list-style: none;
+}
+
+.card ul li {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.card ul li:before {
+    content: "•";
+    color: var(--accent-light);
+    font-weight: bold;
+    display: inline-block;
+    width: 15px;
+}
+
+/* Bottom Call-To-Action Framework */
+.cta {
+    text-align: center;
+    padding: 60px 40px;
+    background: linear-gradient(180deg, var(--panel) 0%, rgba(14, 165, 233, 0.03) 100%);
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #475569;
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+}
+
+/* Flawless Mobile Responsiveness Layout */
+@media (max-width: 960px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    .hero {
+        padding-top: 120px;
+        padding-bottom: 60px;
+    }
+    .hero p {
+        margin: 0 auto;
+    }
+    h1 {
+        font-size: 2.6rem;
+    }
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 500px;
+        margin: 30px auto 0 auto;
+    }
+    nav {
+        display: none; /* Can be enhanced to a burger-menu if needed */
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container">
+<div class="logo">FadRian<span>.</span></div>
+<nav>
+<a href="#about">About</a>
+<a href="#experience">Experience</a>
+<a href="#cases">Case Studies</a>
+<a href="#tech">Technology</a>
+</nav>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<div class="hero-grid">
+<div>
+<span class="badge">Enterprise Data • Analytics • Governance</span>
+<h1>Transforming Data Into <span class="gradient">Strategic Decisions</span></h1>
+<p>Enterprise Data & Digital Governance Consultant specializing in SQL Development, Dashboard Engineering, Reporting Automation, Electronic Records Management, Security Monitoring, and Executive KPI Reporting.</p>
+<a href="#cases" class="btn">View Case Studies</a>
+
+<div class="stats">
+<div class="glass stat"><h3>124K+</h3><p>Documents Managed</p></div>
+<div class="glass stat"><h3>85+</h3><p>Reports Automated</p></div>
+<div class="glass stat"><h3>98%</h3><p>Compliance Visibility</p></div>
+<div class="glass stat"><h3>99%</h3><p>Data Accuracy</p></div>
+</div>
+</div>
+
+<div class="glass profile">
+<div class="avatar">FR</div>
+<h2 style="margin-top:24px">Fad Rian</h2>
+<p style="color:#64748b; font-size: 0.9rem; margin-top: 4px; letter-spacing: 0.02em;">Data Management Specialist</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2 class="title">About</h2>
+<p class="sub">Professional experience supporting government and enterprise environments through data analytics, records governance, KPI monitoring, SQL automation, helpdesk analytics, and security oversight.</p>
+</div>
+</section>
+
+<section id="cases">
+<div class="container">
+<h2 class="title">Enterprise Case Studies</h2>
+<p class="sub" style="margin-bottom: 40px;">Simulated dashboards and technical deep-dives representing engineering capabilities without breaching enterprise confidentiality.</p>
+
+<div class="case-grid">
+
+<!-- CASE 1: Records Governance -->
+<div class="glass case">
+    <div class="mock">
+        <div class="kpi-row">
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Managed</span>
+                <span style="font-size:14px; font-weight:700; color:#fff;">124K+</span>
+            </div>
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Accuracy</span>
+                <span style="font-size:14px; font-weight:700; color:#10b981;">99.2%</span>
+            </div>
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Retention</span>
+                <span style="font-size:14px; font-weight:700; color:#38bdf8;">98.7%</span>
+            </div>
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Nodes</span>
+                <span style="font-size:14px; font-weight:700; color:#fbbf24;">680 Org</span>
+            </div>
+        </div>
+        <!-- Simulated Distribution Chart -->
+        <div style="margin-top:15px; padding:10px; background:#0b111e; border-radius:8px; border:1px solid rgba(255,255,255,0.02);">
+            <span style="font-size:10px; color:#94a3b8; display:block; margin-bottom:6px;">Classification Distribution Trend</span>
+            <div style="display:flex; gap:4px; align-items:flex-end; height:35px; padding-bottom:2px;">
+                <div style="flex:1; background:#1e293b; height:40%;"></div>
+                <div style="flex:1; background:#1e293b; height:60%;"></div>
+                <div style="flex:1; background:var(--accent-light); height:85%;"></div>
+                <div style="flex:1; background:var(--accent2); height:95%;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <div class="tag">CASE 01 • Governance</div>
+        <h3>Electronic Records Governance</h3>
+        <p style="margin-bottom:12px;">Implementation of a nationwide electronic records governance framework focused on workflow mapping and classification matrix accuracy.</p>
+        <div style="font-size:12px; color:#94a3b8; border-top:1px solid var(--border); padding-top:12px;">
+            <p style="margin-bottom:4px;"><strong>Challenge:</strong> High rates of document distribution inconsistencies across complex multi-tiered organizational structures.</p>
+            <p><strong>Solution:</strong> Restructured data classification logic schemas to automatically enforce retention and standard routing rules.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CASE 2: Helpdesk Analytics -->
+<div class="glass case">
+    <div class="mock">
+        <div class="kpi-row">
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Total</span>
+                <span style="font-size:14px; font-weight:700; color:#fff;">271</span>
+            </div>
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Resolved</span>
+                <span style="font-size:14px; font-weight:700; color:#10b981;">202</span>
+            </div>
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">Pending</span>
+                <span style="font-size:14px; font-weight:700; color:#f43f5e;">69</span>
+            </div>
+            <div class="kpi">
+                <span style="display:block; font-size:10px; color:#64748b; text-transform:uppercase;">SLA Rate</span>
+                <span style="font-size:14px; font-weight:700; color:#38bdf8;">97.8%</span>
+            </div>
+        </div>
+        <!-- Simulated SLA Alert Status -->
+        <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; background:rgba(16,185,129,0.05); padding:8px 12px; border-radius:6px; border:1px solid rgba(16,185,129,0.1);">
+            <span style="font-size:11px; color:#34d399;">✔ Queue Performance: Optimal</span>
+            <span style="font-size:10px; background:#10b981; color:#fff; padding:2px 6px; border-radius:4px;">95% Target</span>
+        </div>
+    </div>
+    <div class="content">
+        <div class="tag">CASE 02 • Operations</div>
+        <h3>National Helpdesk Analytics</h3>
+        <p style="margin-bottom:12px;">Monitoring technical issue resolution rates and system queue performance to ensure uninterrupted support availability for active systems.</p>
+        <div style="font-size:12px; color:#94a3b8; border-top:1px solid var(--border); padding-top:12px;">
+            <p style="margin-bottom:4px;"><strong>Challenge:</strong> Escalating bottle-necks in support channels due to unmonitored request aging thresholds.</p>
+            <p><strong>Solution:</strong> Integrated data tracking metrics to categorize workloads by severity levels and enforce rigid SLA countdown triggers.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CASE 3: SQL Reporting Factory -->
+<div class="glass case">
+    <div class="mock" style="justify-content: flex-start;">
+        <!-- Simulated Code Interface Header -->
+        <div style="display:flex; justify-content:space-between; font-family:monospace; font-size:10px; color:#64748b; margin-bottom:8px; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:4px;">
+            <span>🔧 query_optimizer.sql</span>
+            <span style="color:#10b981;">EXECUTION: 0.12s</span>
+        </div>
+        <!-- Mini SQL Code Lines -->
+        <div style="font-family:monospace; font-size:10px; color:#94a3b8; line-height:1.4;">
+            <p><span style="color:#f43f5e;">SELECT</span> date_trunc(<span style="color:#10b981;">'day'</span>, created_at),</p>
+            <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:#38bdf8;">count</span>(id) <span style="color:#f43f5e;">AS</span> automated_logs</p>
+            <p><span style="color:#f43f5e;">FROM</span> system_records <span style="color:#f43f5e;">GROUP BY</span> 1;</p>
+        </div>
+    </div>
+    <div class="content">
+        <div class="tag">CASE 03 • Engineering</div>
+        <h3>SQL Reporting Factory</h3>
+        <p style="margin-bottom:12px;">Automating periodic high-volume reporting pipelines using advanced relational relational query frameworks.</p>
+        <div style="font-size:12px; color:#94a3b8; border-top:1px solid var(--border); padding-top:12px;">
+            <p style="margin-bottom:4px;"><strong>Challenge:</strong> Significant degradation in database responsiveness during complex multi-table analytical aggregations.</p>
+            <p><strong>Solution:</strong> Re-engineered legacy JOIN procedures and implemented robust database indexing paradigms for seamless data delivery.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CASE 4: Executive Command Center -->
+<div class="glass case">
+    <div class="mock">
+        <span style="font-size:11px; color:#94a3b8; display:block; margin-bottom:10px;">Strategic KPI Progress Wall</span>
+        <!-- Custom CSS Progress Bar Group -->
+        <div style="margin-bottom:8px;">
+            <div style="display:flex; justify-content:space-between; font-size:10px; margin-bottom:3px;">
+                <span style="color:#cbd5e1;">Data Synchronization Rate</span>
+                <span style="color:var(--accent-light);">99.8%</span>
+            </div>
+            <div style="background:#1e293b; height:6px; border-radius:3px; overflow:hidden;">
+                <div style="background:var(--accent-light); width:99.8%; height:100%;"></div>
+            </div>
+        </div>
+        <div>
+            <div style="display:flex; justify-content:space-between; font-size:10px; margin-bottom:3px;">
+                <span style="color:#cbd5e1;">System Interoperability</span>
+                <span style="color:var(--accent2);">94.8%</span>
+            </div>
+            <div style="background:#1e293b; height:6px; border-radius:3px; overflow:hidden;">
+                <div style="background:var(--accent2); width:94.8%; height:100%;"></div>
+            </div>
+        </div>
+    </div>
+    <div class="content">
+        <div class="tag">CASE 04 • Business Intelligence</div>
+        <h3>Executive KPI Command Center</h3>
+        <p style="margin-bottom:12px;">Developing comprehensive summary layers and performance views to support data-driven executive decision-making.</p>
+        <div style="font-size:12px; color:#94a3b8; border-top:1px solid var(--border); padding-top:12px;">
+            <p style="margin-bottom:4px;"><strong>Challenge:</strong> Crucial raw telemetry scattered and isolated across disparate infrastructure layers and divisions.</p>
+            <p><strong>Solution:</strong> Unified decoupled parameter streams into an integrated centralized business intelligence dashboard.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CASE 5: Security & Audit Intelligence -->
+<div class="glass case">
+    <div class="mock" style="justify-content: flex-start;">
+        <span style="font-size:11px; color:#94a3b8; display:block; margin-bottom:8px;">Compliance & Audit Log Monitor</span>
+        <!-- Mini Audit Matrix Table -->
+        <table style="width:100%; font-size:10px; border-collapse:collapse; color:#cbd5e1;">
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.05); text-align:left;">
+                <th style="padding-bottom:4px; color:#64748b;">Scope</th>
+                <th style="padding-bottom:4px; color:#64748b;">Readiness</th>
+                <th style="padding-bottom:4px; text-align:right; color:#64748b;">Status</th>
+            </tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.02);">
+                <td style="padding:4px 0;">Data Access Control</td>
+                <td>100% Verified</td>
+                <td style="text-align:right; color:#10b981;">● Secure</td>
+            </tr>
+            <tr>
+                <td style="padding:4px 0;">Retention Policy</td>
+                <td>98.4% Compliant</td>
+                <td style="text-align:right; color:#fbbf24;">● Ready</td>
+            </tr>
+        </table>
+    </div>
+    <div class="content">
+        <div class="tag">CASE 05 • Security & Risk</div>
+        <h3>Security & Audit Intelligence</h3>
+        <p style="margin-bottom:12px;">Providing audit log intelligence and continuous oversight tracking to maximize system compliance and security readiness.</p>
+        <div style="font-size:12px; color:#94a3b8; border-top:1px solid var(--border); padding-top:12px;">
+            <p style="margin-bottom:4px;"><strong>Challenge:</strong> Insufficient clarity in diagnostic visibility to trace structural modifications or unexpected anomalies.</p>
+            <p><strong>Solution:</strong> Formulated structured forensic query procedures for systematic tracking of system access behaviors.</p>
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="tech">
+<div class="container">
+<h2 class="title">Technology Stack</h2>
+<p class="sub" style="margin-bottom: 40px;">Core technologies and methodologies utilized across enterprise-level implementations.</p>
+<div class="grid">
+<div class="glass card"><h3>Data & Database</h3><ul><li>PostgreSQL</li><li>SQL Architecture</li><li>Data Modeling</li></ul></div>
+<div class="glass card"><h3>Analytics & Reporting</h3><ul><li>Grafana Enterprise</li><li>Advanced Excel</li><li>KPI Reporting</li></ul></div>
+<div class="glass card"><h3>Governance</h3><ul><li>Records Management</li><li>Audit Support</li><li>Security Monitoring</li></ul></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="glass cta">
+<h2>Let's Build Data-Driven Solutions</h2>
+<p style="color:#94a3b8; margin:15px 0 30px 0; font-size: 1.05rem;">Available for SQL Development, Dashboard Engineering, Reporting Automation, Analytics and Governance Projects.</p>
+<a href="mailto:your-email@example.com" class="btn">Schedule Consultation</a>
+</div>
+</div>
+</section>
+
+<footer>© 2026 Fad Rian | Enterprise Data & Digital Governance Consultant</footer>
+
+</body>
+</html>
